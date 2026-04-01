@@ -28,7 +28,7 @@
     <div id="area-dos-vips" style="margin-top: 20px;"></div>
     <script>
         function buscarVips() {
-            fetch('https://api-vip-italo.onrender.com')
+        fetch('https://api-vip-italo.onrender.com/vips')
                 .then(resposta => resposta.json())
                 .then(dados => {
                     const area = document.getElementById('area-dos-vips');
@@ -54,7 +54,7 @@
                 idade: parseInt(idadeDigitada),
                 tipoIngresso: ingressoDigitado
             };
-            fetch('https://api-vip-italo.onrender.com', {
+            fetch('https://api-vip-italo.onrender.com/vips', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'
